@@ -1,0 +1,15 @@
+# Pliki tymczasowe i locki KiCada
+~*
+*.lck
+
+# Kopie zapasowe
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-backups/
+
+# Pamięć podręczna i ustawienia użytkownika (nie wysyłamy tego)
+fp-info-cache
+*.kicad_prl
