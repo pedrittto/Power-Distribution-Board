@@ -5443,8 +5443,8 @@
 		(at 247.34 63.774 -90)
 		(descr "Through hole IDC box header, 2x03, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x03 2.54mm double row")
-		(property "Reference" "J2"
-			(at -4.324 8.99 180)
+		(property "Reference" "J2-3A"
+			(at -4.334 8.35 180)
 			(layer "F.SilkS")
 			(uuid "cdaba240-2630-469e-9094-502b1ced1044")
 			(effects
@@ -51221,8 +51221,8 @@
 		(at 279.14 63.782 -90)
 		(descr "Through hole IDC box header, 2x03, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x03 2.54mm double row")
-		(property "Reference" "J3"
-			(at -4.382 8.99 180)
+		(property "Reference" "J3-3A"
+			(at -4.392 8.42 180)
 			(layer "F.SilkS")
 			(uuid "72e74e29-11ee-452d-b3eb-7b001b27822f")
 			(effects
