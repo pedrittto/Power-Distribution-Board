@@ -4,4 +4,5 @@
   (lib (name "2026-05-09_11-04-37")(type "KiCad")(uri "C:/Users/piotr/Desktop/satlab_projekty/obsw-powersupply/libs/2026-05-09_11-04-37.kicad_sym")(options "")(descr ""))
   (lib (name "TPS7A4")(type "KiCad")(uri "C:/Users/piotr/Desktop/satlab_projekty/obsw-powersupply/libs/TPS7A4.kicad_sym")(options "")(descr ""))
   (lib (name "ldo2")(type "KiCad")(uri "C:/Users/piotr/Desktop/satlab_projekty/obsw-powersupply/libs/ldo2.kicad_sym")(options "")(descr ""))
+  (lib (name "3ewfsdfsdffsfd")(type "KiCad")(uri "C:/Users/piotr/Documents/KiCad/9.0/symbols/2026-06-06_13-18-38.kicad_sym")(options "")(descr ""))
 )
