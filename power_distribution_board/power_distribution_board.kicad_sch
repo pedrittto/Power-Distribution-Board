@@ -48130,7 +48130,7 @@
 				)
 			)
 		)
-		(property "Value" "20A"
+		(property "Value" "30A"
 			(at 539.496 364.998 90)
 			(effects
 				(font
@@ -48165,7 +48165,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "3568 KEYSTONE"
+		(property "MPN" "UNIVAL 30A"
 			(at 539.75 363.22 90)
 			(effects
 				(font
