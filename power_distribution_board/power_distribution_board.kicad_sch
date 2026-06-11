@@ -21636,7 +21636,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1500uF"
 			(at 506.73 367.4109 0)
 			(effects
 				(font
@@ -21673,7 +21673,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "EEEFP1A102AP PANASONIC"
+		(property "MPN" "EEEFT1A152AP"
 			(at 502.92 367.03 0)
 			(effects
 				(font
@@ -23434,7 +23434,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 402.59 90)
 			(effects
 				(font
@@ -23519,7 +23519,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 140.97 90)
 			(effects
 				(font
@@ -25205,7 +25205,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 335.28 90)
 			(effects
 				(font
@@ -25730,7 +25730,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 284.48 468.63 90)
 			(effects
 				(font
@@ -28078,7 +28078,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 284.48 267.97 90)
 			(effects
 				(font
@@ -29105,7 +29105,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 336.55 133.35 90)
 			(effects
 				(font
@@ -30287,7 +30287,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "DS1018-142BX CONNFLY"
+		(property "MPN" "1712805"
 			(at 554.99 365.76 0)
 			(effects
 				(font
@@ -30776,7 +30776,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1500uF"
 			(at 518.16 367.4109 0)
 			(effects
 				(font
@@ -30813,7 +30813,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "EEEFP1A102AP PANASONIC"
+		(property "MPN" "EEEFT1A152AP"
 			(at 514.35 367.03 0)
 			(effects
 				(font
@@ -31974,7 +31974,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 284.48 402.59 90)
 			(effects
 				(font
@@ -33989,7 +33989,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 267.97 90)
 			(effects
 				(font
@@ -34467,7 +34467,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 334.01 394.97 90)
 			(effects
 				(font
@@ -34640,7 +34640,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 82.55 534.67 90)
 			(effects
 				(font
@@ -34725,7 +34725,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 468.63 90)
 			(effects
 				(font
@@ -36564,7 +36564,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 132.08 527.05 90)
 			(effects
 				(font
@@ -37176,7 +37176,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 133.35 327.66 90)
 			(effects
 				(font
@@ -37327,7 +37327,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 83.82 204.47 90)
 			(effects
 				(font
@@ -37557,7 +37557,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 334.01 260.35 90)
 			(effects
 				(font
@@ -38457,7 +38457,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 284.48 534.67 90)
 			(effects
 				(font
@@ -39305,7 +39305,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 284.48 335.28 90)
 			(effects
 				(font
@@ -39522,7 +39522,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 133.35 394.97 90)
 			(effects
 				(font
@@ -39752,7 +39752,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 287.02 140.97 90)
 			(effects
 				(font
@@ -40495,7 +40495,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 334.01 527.05 90)
 			(effects
 				(font
@@ -41158,7 +41158,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1500uF"
 			(at 495.3 367.4109 0)
 			(effects
 				(font
@@ -41195,7 +41195,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "EEEFP1A102AP PANASONIC"
+		(property "MPN" "EEEFT1A152AP"
 			(at 491.49 367.03 0)
 			(effects
 				(font
@@ -41631,7 +41631,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 334.01 327.66 90)
 			(effects
 				(font
@@ -42143,7 +42143,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 133.35 461.01 90)
 			(effects
 				(font
@@ -42580,7 +42580,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 86.36 82.55 90)
 			(effects
 				(font
@@ -43341,7 +43341,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-07715RL YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 133.35 196.85 90)
 			(effects
 				(font
@@ -43492,7 +43492,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 133.35 260.35 90)
 			(effects
 				(font
@@ -43922,6 +43922,15 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(at 708.66 396.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "USB4105-GF-A "
 			(at 708.66 396.24 0)
 			(effects
 				(font
@@ -46118,7 +46127,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 334.01 461.01 90)
 			(effects
 				(font
@@ -46336,7 +46345,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 336.55 74.93 90)
 			(effects
 				(font
@@ -47227,7 +47236,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0603FR-072K1L YAGEO"
+		(property "MPN" "WR06X2101FTL"
 			(at 335.28 198.12 90)
 			(effects
 				(font
@@ -48316,7 +48325,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 287.02 82.55 90)
 			(effects
 				(font
@@ -51354,7 +51363,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10B223KB8NNND"
 			(at 285.75 205.74 90)
 			(effects
 				(font
